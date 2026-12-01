@@ -22,9 +22,9 @@
     "@replay/ir": "*"
   },
   "devDependencies": {
-    "@types/node": "^26.5.1",
-    "rimraf": "^6.1.2",
+    "@types/node": "^26.6.11",
+    "rimraf": "^6.1.4",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.0"
+    "vitest": "^5.1.2"
   }
 }
